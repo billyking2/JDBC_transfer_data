@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="mysql-connector-java-8.0.28">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/mysql-connector-java-8.0.28.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/mssql-jdbc-12.10.1.jre11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/mssql-jdbc-12.10.1.jre8.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/junit-4.13.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/hamcrest-core-2.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/hamcrest-2.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/druid-1.2.9.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
